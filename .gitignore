@@ -1,0 +1,27 @@
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# Docker
+pgdata/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+frontend/secrets/
+
+# System / IDEs
+.DS_Store
+.vscode/
+.idea/
+*.log
